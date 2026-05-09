@@ -1,0 +1,12 @@
+{
+  "name": "new-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio with backend-powered terminal contact",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
